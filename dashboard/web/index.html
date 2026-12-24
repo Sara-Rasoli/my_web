@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AutoInsight | Automotive market analytics</title><link rel="stylesheet" href="/style.css"><script src="/plotly.js"></script><script src="/app.js" defer></script></head>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23007C78'/%3E%3Cpath d='M14 36l6-15h24l6 15v14H14z' fill='white'/%3E%3Cpath d='M21 34l4-8h14l4 8z' fill='%23132B40'/%3E%3Ccircle cx='22' cy='43' r='4' fill='%23007C78'/%3E%3Ccircle cx='42' cy='43' r='4' fill='%23007C78'/%3E%3C/svg%3E">
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark"><i></i><i></i><i></i></span><div>Auto<span>Insight</span><small>Automotive analytics</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Dashboard navigation">
+    <button data-page="overview" class="active"><span class="nav-icon">▦</span>Market overview</button>
+    <button data-page="brands"><span class="nav-icon">▥</span>Brands &amp; models</button>
+    <button data-page="prices"><span class="nav-icon">↗</span>Price &amp; specifications</button>
+    <button data-page="fuel"><span class="nav-icon">◉</span>Fuel types</button>
+    <button data-page="countries"><span class="nav-icon">◎</span>Countries</button>
+    <button data-page="finder"><span class="nav-icon">⌕</span>Car finder &amp; comparison</button>
+    <button data-page="method"><span class="nav-icon">ⓘ</span>Data &amp; method</button>
+  </nav>
+  <div class="source"><span class="status-dot"></span><div><strong>AutoScout24</strong><small>November 2025 snapshot</small><small>European vehicle listings</small></div></div>
+</aside>
+<main>
+  <header class="top"><div class="breadcrumb">AutoInsight <span>/</span> <strong id="crumb">Market overview</strong></div><a href="https://doi.org/10.5281/zenodo.17643343" target="_blank" rel="noopener">Dataset source ↗</a></header>
+  <section class="page-head"><div><p class="eyebrow">EUROPEAN AUTOMOTIVE MARKET</p><h1 id="page-title">Market overview</h1><p id="page-desc">Explore vehicle availability, asking prices and the composition of the market.</p></div><button id="export" class="primary">↓ Export filtered CSV</button></section>
+  <section class="filter-panel"><div class="filter-title"><h2>Explore listings</h2><button id="reset" class="subtle">Reset filters</button></div>
+    <div class="filters" id="filter-fields"></div>
+    <details class="advanced"><summary>More filters</summary><div class="filters" id="advanced-fields"></div></details>
+    <div class="filter-bottom"><span id="scope" role="status">Loading dataset…</span><button id="apply" class="primary">Apply filters</button></div>
+  </section>
+  <div id="status" role="status" aria-live="polite" hidden></div>
+  <section id="metrics" class="metrics" aria-label="Market statistics"></section>
+  <section id="finder-controls" class="panel" hidden><div class="section-title"><h2>Find vehicles within your budget</h2></div><div class="finder-inputs"><label>Maximum budget (€)<input id="budget" type="number" min="0" step="500" value="50000"></label><label>Sort shortlist<select id="sort"><option>Lowest asking price</option><option>Lowest mileage</option><option>Newest recorded year</option></select></label><button id="find" class="primary">Find vehicles</button></div><div id="budget-metrics" class="metrics compact"></div><p class="muted">Historical advertised listings only; availability and asking prices may have changed.</p></section>
+  <section id="charts" class="chart-grid" aria-label="Interactive charts"></section>
+  <section id="insights" class="panel" hidden><div class="section-title"><h2>Key findings</h2></div><ul id="insight-list"></ul></section>
+  <section id="comparison" class="panel" hidden><div class="section-title"><h2>Compare selected vehicles</h2><span id="comparison-count" class="muted"></span></div><div id="comparison-content"></div></section>
+  <section id="table-panel" class="panel" hidden><div class="section-title"><div><h2 id="table-title">Vehicle inventory</h2><p id="table-note" class="muted"></p></div><button id="view-comparison" class="primary" hidden>View comparison</button></div><div class="table-wrap"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div></section>
+  <section id="methods" class="panel" hidden><h2>Dataset &amp; methodology</h2><p>AutoScout24 Car Listings Dataset (2025), DOI 10.5281/zenodo.17643343. One retained observation represents one advertised listing. Prices are asking prices in EUR.</p><p>Missing values are preserved; known-fuel and known-country percentages exclude unknown entries. Registration year falls back to production year; cohort charts cover 2012–2025 and include at least 50 listings per cohort. Scatter plots use a reproducible sample of up to 6,000 listings.</p><p>Limitations: one marketplace snapshot, uneven country and brand representation, no confirmed sales, no buyer intentions. Listing availability does not demonstrate consumer purchase preferences or causation.</p></section>
+  <footer>AutoInsight · AutoScout24 dataset · Listing statistics, not confirmed purchases</footer>
+</main>
+</body></html>

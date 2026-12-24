@@ -1,0 +1,826 @@
+{
+  "missing_pct_restored": {
+    "missing % in cleaned file": {
+      "price": 0.0,
+      "mileage_km_raw": 0.4,
+      "power_kw": 1.4,
+      "power_hp": 1.4,
+      "cylinders": 21.4,
+      "cylinders_volume_cc": 11.5,
+      "nr_seats": 0.1,
+      "nr_doors": 0.0,
+      "nr_prev_owners": 45.6,
+      "gears": 36.7,
+      "production_year": 81.8,
+      "weight_kg": 20.4,
+      "registration_date": 0.2,
+      "co2_emission_grper_km": 79.3,
+      "co2_emission_grper_wltp_km": 60.8,
+      "fuel_cons_comb_l100_km": 64.4,
+      "fuel_cons_comb_l100_wltp_km": 74.7,
+      "electric_range_km": 89.2,
+      "price_net": 71.7,
+      "latitude": 0.3,
+      "longitude": 0.3
+    },
+    "missing % after restoring": {
+      "price": 0.0,
+      "mileage_km_raw": 0.4,
+      "power_kw": 1.4,
+      "power_hp": 1.4,
+      "cylinders": 20.7,
+      "cylinders_volume_cc": 10.5,
+      "nr_seats": 4.0,
+      "nr_doors": 1.2,
+      "nr_prev_owners": 45.6,
+      "gears": 36.6,
+      "production_year": 81.8,
+      "weight_kg": 20.4,
+      "registration_date": 0.2,
+      "co2_emission_grper_km": 79.3,
+      "co2_emission_grper_wltp_km": 60.8,
+      "fuel_cons_comb_l100_km": 64.4,
+      "fuel_cons_comb_l100_wltp_km": 74.6,
+      "electric_range_km": 89.2,
+      "price_net": 71.7,
+      "latitude": 0.3,
+      "longitude": 0.3
+    }
+  },
+  "raw_file_used": true,
+  "currency_used": "EUR",
+  "listings_other_currency_removed": 0,
+  "placeholder_prices_removed": 0,
+  "n_listings_analysed": 114050,
+  "fuel_column": "fuel_category",
+  "descriptive_stats": {
+    "count": {
+      "price": 114050.0,
+      "mileage": 113543.0,
+      "age": 113890.0,
+      "power_kw": 112461.0,
+      "cylinders_volume_cc": 101066.0,
+      "weight_kg": 90767.0,
+      "co2_wltp": 44694.0,
+      "fuel_cons": 28945.0,
+      "nr_seats": 109426.0,
+      "prev_owners": 61994.0
+    },
+    "mean": {
+      "price": 57179.33092503288,
+      "mileage": 72879.00505535348,
+      "age": 5.261181842128369,
+      "power_kw": 200.38663181013862,
+      "cylinders_volume_cc": 2385.0386579067144,
+      "weight_kg": 1853.5221941895181,
+      "co2_wltp": 135.36496845214123,
+      "fuel_cons": 7.298220763517015,
+      "nr_seats": 4.731233893224645,
+      "prev_owners": 1.3699551569506727
+    },
+    "std": {
+      "price": 107553.59093450513,
+      "mileage": 70131.14957859252,
+      "age": 5.622301790063655,
+      "power_kw": 104.38245956425182,
+      "cylinders_volume_cc": 861.1969282519199,
+      "weight_kg": 407.7990786758182,
+      "co2_wltp": 83.51727205309493,
+      "fuel_cons": 45.96340657073485,
+      "nr_seats": 0.8256875966783592,
+      "prev_owners": 0.8644344524839502
+    },
+    "min": {
+      "price": 500.0,
+      "mileage": 0.0,
+      "age": 0.0,
+      "power_kw": 1.0,
+      "cylinders_volume_cc": 119.0,
+      "weight_kg": 328.0,
+      "co2_wltp": 0.0,
+      "fuel_cons": 0.0,
+      "nr_seats": 1.0,
+      "prev_owners": 0.0
+    },
+    "25%": {
+      "price": 23900.0,
+      "mileage": 10632.5,
+      "age": 0.0,
+      "power_kw": 120.0,
+      "cylinders_volume_cc": 1956.0,
+      "weight_kg": 1550.0,
+      "co2_wltp": 70.0,
+      "fuel_cons": 5.3,
+      "nr_seats": 5.0,
+      "prev_owners": 1.0
+    },
+    "50%": {
+      "price": 39880.0,
+      "mileage": 58296.0,
+      "age": 4.0,
+      "power_kw": 170.0,
+      "cylinders_volume_cc": 1998.0,
+      "weight_kg": 1815.0,
+      "co2_wltp": 142.0,
+      "fuel_cons": 6.4,
+      "nr_seats": 5.0,
+      "prev_owners": 1.0
+    },
+    "75%": {
+      "price": 69900.0,
+      "mileage": 113000.0,
+      "age": 8.0,
+      "power_kw": 270.0,
+      "cylinders_volume_cc": 2993.0,
+      "weight_kg": 2140.0,
+      "co2_wltp": 185.0,
+      "fuel_cons": 8.4,
+      "nr_seats": 5.0,
+      "prev_owners": 2.0
+    },
+    "max": {
+      "price": 13500000.0,
+      "mileage": 1000000.0,
+      "age": 70.0,
+      "power_kw": 1177.0,
+      "cylinders_volume_cc": 8000.0,
+      "weight_kg": 4640.0,
+      "co2_wltp": 1830.0,
+      "fuel_cons": 7500.0,
+      "nr_seats": 9.0,
+      "prev_owners": 99.0
+    },
+    "median": {
+      "price": 39880.0,
+      "mileage": 58296.0,
+      "age": 4.0,
+      "power_kw": 170.0,
+      "cylinders_volume_cc": 1998.0,
+      "weight_kg": 1815.0,
+      "co2_wltp": 142.0,
+      "fuel_cons": 6.4,
+      "nr_seats": 5.0,
+      "prev_owners": 1.0
+    },
+    "skew": {
+      "price": 47.434,
+      "mileage": 1.267,
+      "age": 1.677,
+      "power_kw": 1.075,
+      "cylinders_volume_cc": 1.002,
+      "weight_kg": 0.391,
+      "co2_wltp": 0.157,
+      "fuel_cons": 152.543,
+      "nr_seats": -1.522,
+      "prev_owners": 25.864
+    },
+    "kurtosis": {
+      "price": 3731.442,
+      "mileage": 2.438,
+      "age": 4.534,
+      "power_kw": 1.525,
+      "cylinders_volume_cc": 1.423,
+      "weight_kg": 0.08,
+      "co2_wltp": 3.36,
+      "fuel_cons": 24521.944,
+      "nr_seats": 5.717,
+      "prev_owners": 2649.633
+    },
+    "missing_%": {
+      "price": 0.0,
+      "mileage": 0.445,
+      "age": 0.14,
+      "power_kw": 1.393,
+      "cylinders_volume_cc": 11.384,
+      "weight_kg": 20.415,
+      "co2_wltp": 60.812,
+      "fuel_cons": 74.621,
+      "nr_seats": 4.054,
+      "prev_owners": 45.643
+    }
+  },
+  "price_mean": 57179.33,
+  "price_median": 39880.0,
+  "freq_make_share_pct": {
+    "BMW": 32.65,
+    "Porsche": 21.61,
+    "Mercedes-Benz": 15.58,
+    "Audi": 12.9,
+    "Alfa Romeo": 6.53,
+    "Suzuki": 3.92,
+    "Volvo": 3.15,
+    "Honda": 0.8,
+    "Hyundai": 0.54,
+    "Aston Martin": 0.37
+  },
+  "freq_body_type_share_pct": {
+    "Off-Road/Pick-up": 38.36,
+    "Sedan": 21.05,
+    "Station wagon": 13.69,
+    "Coupe": 12.01,
+    "Convertible": 6.33,
+    "Compact": 4.24,
+    "Van": 2.23,
+    "Other": 1.0,
+    "Transporter": 0.8,
+    "Panel van": 0.16
+  },
+  "freq_fuel_share_pct": {
+    "Gasoline": 44.17,
+    "Diesel": 31.26,
+    "Electric/Gasoline": 14.9,
+    "Electric": 6.29,
+    "Electric/Diesel": 2.92,
+    "Others": 0.23,
+    "LPG": 0.19,
+    "CNG": 0.04,
+    "Ethanol": 0.01
+  },
+  "freq_transmission_share_pct": {
+    "Automatic": 81.89,
+    "Manual": 14.62,
+    "Semi-automatic": 3.49
+  },
+  "freq_seller_type_share_pct": {
+    "Dealer": 82.69,
+    "PrivateSeller": 17.31
+  },
+  "freq_country_code_share_pct": {
+    "DE": 38.77,
+    "IT": 20.29,
+    "NL": 14.67,
+    "BE": 7.81,
+    "ES": 6.72,
+    "AT": 6.26,
+    "FR": 4.91,
+    "LU": 0.56
+  },
+  "freq_condition_share_pct": {
+    "Used": 81.55,
+    "Unknown": 12.11,
+    "New": 3.36,
+    "Pre-registered": 2.99
+  },
+  "distribution_checks": {
+    "skew": {
+      "price": 47.434,
+      "mileage": 1.267,
+      "age": 1.677,
+      "power_kw": 1.075,
+      "cylinders_volume_cc": 1.002,
+      "weight_kg": 0.391,
+      "co2_wltp": 0.157,
+      "fuel_cons": 152.543,
+      "nr_seats": -1.522,
+      "prev_owners": 25.864
+    },
+    "log_skew": {
+      "price": -0.645,
+      "mileage": -2.109,
+      "age": -0.022,
+      "power_kw": -0.085,
+      "cylinders_volume_cc": 0.133,
+      "weight_kg": -0.271,
+      "co2_wltp": -1.824,
+      "fuel_cons": -0.884,
+      "nr_seats": -2.524,
+      "prev_owners": 1.799
+    },
+    "IQR_outliers": {
+      "price": 7278,
+      "mileage": 1810,
+      "age": 3385,
+      "power_kw": 1016,
+      "cylinders_volume_cc": 1158,
+      "weight_kg": 585,
+      "co2_wltp": 153,
+      "fuel_cons": 1781,
+      "nr_seats": 24729,
+      "prev_owners": 1171
+    },
+    "outlier_%": {
+      "price": 6.381,
+      "mileage": 1.594,
+      "age": 2.972,
+      "power_kw": 0.903,
+      "cylinders_volume_cc": 1.146,
+      "weight_kg": 0.645,
+      "co2_wltp": 0.342,
+      "fuel_cons": 6.153,
+      "nr_seats": 22.599,
+      "prev_owners": 1.889
+    }
+  },
+  "price_skew": 47.434,
+  "log_price_skew": -0.646,
+  "log_price_outliers": 3891,
+  "tier_share_pct": {
+    "Budget (<15k)": 11.06,
+    "Mid (15-40k)": 39.95,
+    "Premium (40-80k)": 29.53,
+    "Luxury (>80k)": 19.46
+  },
+  "cramers_v_with_price_tier": {
+    "make": 0.443,
+    "body_type": 0.249,
+    "seller_type": 0.239,
+    "fuel": 0.213,
+    "condition": 0.183,
+    "country_code": 0.094
+  },
+  "top_makes_table": {
+    "listings": {
+      "BMW": 37239,
+      "Porsche": 24642,
+      "Mercedes-Benz": 17772,
+      "Audi": 14708,
+      "Alfa Romeo": 7448,
+      "Suzuki": 4474,
+      "Volvo": 3598,
+      "Honda": 909,
+      "Hyundai": 617,
+      "Aston Martin": 419,
+      "Volkswagen": 352,
+      "BYD": 341,
+      "Ford": 300,
+      "Maserati": 257,
+      "Rolls-Royce": 231
+    },
+    "median_price": {
+      "BMW": 27900.0,
+      "Porsche": 78999.0,
+      "Mercedes-Benz": 58395.0,
+      "Audi": 59999.0,
+      "Alfa Romeo": 26990.0,
+      "Suzuki": 17690.0,
+      "Volvo": 16600.0,
+      "Honda": 11500.0,
+      "Hyundai": 8498.0,
+      "Aston Martin": 119000.0,
+      "Volkswagen": 10500.0,
+      "BYD": 36990.0,
+      "Ford": 10243.5,
+      "Maserati": 46990.0,
+      "Rolls-Royce": 265000.0
+    },
+    "mean_price": {
+      "BMW": 34216.2,
+      "Porsche": 97462.45,
+      "Mercedes-Benz": 71501.03,
+      "Audi": 58653.7,
+      "Alfa Romeo": 26507.93,
+      "Suzuki": 16678.63,
+      "Volvo": 17078.69,
+      "Honda": 11827.84,
+      "Hyundai": 17157.59,
+      "Aston Martin": 250091.82,
+      "Volkswagen": 11992.04,
+      "BYD": 37444.6,
+      "Ford": 11683.49,
+      "Maserati": 62450.3,
+      "Rolls-Royce": 281488.48
+    },
+    "median_age": {
+      "BMW": 5.0,
+      "Porsche": 6.0,
+      "Mercedes-Benz": 0.0,
+      "Audi": 5.0,
+      "Alfa Romeo": 2.0,
+      "Suzuki": 3.0,
+      "Volvo": 8.0,
+      "Honda": 11.0,
+      "Hyundai": 11.0,
+      "Aston Martin": 10.0,
+      "Volkswagen": 10.0,
+      "BYD": 0.0,
+      "Ford": 8.0,
+      "Maserati": 6.0,
+      "Rolls-Royce": 10.0
+    },
+    "median_mileage": {
+      "BMW": 92604.5,
+      "Porsche": 55585.0,
+      "Mercedes-Benz": 9500.0,
+      "Audi": 32574.0,
+      "Alfa Romeo": 43000.0,
+      "Suzuki": 34000.0,
+      "Volvo": 147580.0,
+      "Honda": 128000.0,
+      "Hyundai": 118673.5,
+      "Aston Martin": 31204.0,
+      "Volkswagen": 135562.5,
+      "BYD": 15.0,
+      "Ford": 112378.5,
+      "Maserati": 61057.0,
+      "Rolls-Royce": 32157.5
+    },
+    "share_%": {
+      "BMW": 32.65,
+      "Porsche": 21.61,
+      "Mercedes-Benz": 15.58,
+      "Audi": 12.9,
+      "Alfa Romeo": 6.53,
+      "Suzuki": 3.92,
+      "Volvo": 3.15,
+      "Honda": 0.8,
+      "Hyundai": 0.54,
+      "Aston Martin": 0.37,
+      "Volkswagen": 0.31,
+      "BYD": 0.3,
+      "Ford": 0.26,
+      "Maserati": 0.23,
+      "Rolls-Royce": 0.2
+    }
+  },
+  "top_models_table": {
+    "Porsche Cayenne": 5539,
+    "Porsche Macan": 4244,
+    "Porsche 992": 2969,
+    "BMW X5": 2821,
+    "BMW X1": 2749,
+    "BMW X3": 2670,
+    "Porsche 911": 2464,
+    "BMW 320": 2354,
+    "Porsche Panamera": 2174,
+    "Audi A6": 1927,
+    "Audi Q5": 1876,
+    "BMW 118": 1860,
+    "Alfa Romeo Stelvio": 1860,
+    "Alfa Romeo Tonale": 1815,
+    "BMW 520": 1627
+  },
+  "top3_make_share_pct": 69.84,
+  "price_relationships": {
+    "pearson_r": {
+      "age": -0.5691,
+      "log_mileage": -0.4129,
+      "log_power": 0.7069
+    },
+    "spearman_rho": {
+      "age": -0.5519,
+      "log_mileage": -0.6324,
+      "log_power": 0.7418
+    }
+  },
+  "depreciation_pct_per_year": 8.92,
+  "age_r2": 0.3238,
+  "multi_regression": {
+    "coefficients": {
+      "age": -0.1656,
+      "log_mileage": -0.0671,
+      "log_power": 0.2632
+    },
+    "r2": 0.7693
+  },
+  "eta_squared_log_price": {
+    "model": 0.733,
+    "make": 0.427,
+    "transmission": 0.239,
+    "drive_train": 0.193,
+    "body_type": 0.161,
+    "fuel": 0.09,
+    "seller_type": 0.065,
+    "condition": 0.059,
+    "country_code": 0.011
+  },
+  "median_price_by_age": {
+    "0.0": 64489.0,
+    "1.0": 94990.0,
+    "2.0": 69999.0,
+    "3.0": 43952.0,
+    "4.0": 31900.0,
+    "5.0": 30000.0,
+    "6.0": 32890.0,
+    "7.0": 30420.0,
+    "8.0": 27990.0,
+    "9.0": 21990.0,
+    "10.0": 23345.0,
+    "11.0": 17500.0,
+    "12.0": 23250.0,
+    "13.0": 19894.0,
+    "14.0": 17495.0,
+    "15.0": 11000.0,
+    "16.0": 8800.0,
+    "17.0": 14000.0,
+    "18.0": 12974.0,
+    "19.0": 6990.0,
+    "20.0": 8999.0
+  },
+  "pearson_matrix": {
+    "log_price": {
+      "log_price": 1.0,
+      "age": -0.567,
+      "mileage": -0.667,
+      "power_kw": 0.691,
+      "cylinders_volume_cc": 0.515,
+      "weight_kg": 0.439,
+      "co2_wltp": 0.084,
+      "fuel_cons": 0.004,
+      "prev_owners": -0.241
+    },
+    "age": {
+      "log_price": -0.567,
+      "age": 1.0,
+      "mileage": 0.703,
+      "power_kw": -0.1,
+      "cylinders_volume_cc": 0.192,
+      "weight_kg": -0.237,
+      "co2_wltp": 0.237,
+      "fuel_cons": 0.028,
+      "prev_owners": 0.441
+    },
+    "mileage": {
+      "log_price": -0.667,
+      "age": 0.703,
+      "mileage": 1.0,
+      "power_kw": -0.195,
+      "cylinders_volume_cc": 0.039,
+      "weight_kg": -0.102,
+      "co2_wltp": 0.143,
+      "fuel_cons": -0.004,
+      "prev_owners": 0.362
+    },
+    "power_kw": {
+      "log_price": 0.691,
+      "age": -0.1,
+      "mileage": -0.195,
+      "power_kw": 1.0,
+      "cylinders_volume_cc": 0.838,
+      "weight_kg": 0.483,
+      "co2_wltp": 0.185,
+      "fuel_cons": 0.032,
+      "prev_owners": 0.003
+    },
+    "cylinders_volume_cc": {
+      "log_price": 0.515,
+      "age": 0.192,
+      "mileage": 0.039,
+      "power_kw": 0.838,
+      "cylinders_volume_cc": 1.0,
+      "weight_kg": 0.458,
+      "co2_wltp": 0.478,
+      "fuel_cons": 0.035,
+      "prev_owners": 0.112
+    },
+    "weight_kg": {
+      "log_price": 0.439,
+      "age": -0.237,
+      "mileage": -0.102,
+      "power_kw": 0.483,
+      "cylinders_volume_cc": 0.458,
+      "weight_kg": 1.0,
+      "co2_wltp": -0.219,
+      "fuel_cons": -0.0,
+      "prev_owners": -0.112
+    },
+    "co2_wltp": {
+      "log_price": 0.084,
+      "age": 0.237,
+      "mileage": 0.143,
+      "power_kw": 0.185,
+      "cylinders_volume_cc": 0.478,
+      "weight_kg": -0.219,
+      "co2_wltp": 1.0,
+      "fuel_cons": 0.188,
+      "prev_owners": 0.093
+    },
+    "fuel_cons": {
+      "log_price": 0.004,
+      "age": 0.028,
+      "mileage": -0.004,
+      "power_kw": 0.032,
+      "cylinders_volume_cc": 0.035,
+      "weight_kg": -0.0,
+      "co2_wltp": 0.188,
+      "fuel_cons": 1.0,
+      "prev_owners": 0.003
+    },
+    "prev_owners": {
+      "log_price": -0.241,
+      "age": 0.441,
+      "mileage": 0.362,
+      "power_kw": 0.003,
+      "cylinders_volume_cc": 0.112,
+      "weight_kg": -0.112,
+      "co2_wltp": 0.093,
+      "fuel_cons": 0.003,
+      "prev_owners": 1.0
+    }
+  },
+  "spearman_matrix": {
+    "log_price": {
+      "log_price": 1.0,
+      "age": -0.551,
+      "mileage": -0.63,
+      "power_kw": 0.74,
+      "cylinders_volume_cc": 0.512,
+      "weight_kg": 0.474,
+      "co2_wltp": 0.163,
+      "fuel_cons": 0.432,
+      "prev_owners": -0.274
+    },
+    "age": {
+      "log_price": -0.551,
+      "age": 1.0,
+      "mileage": 0.829,
+      "power_kw": -0.071,
+      "cylinders_volume_cc": 0.182,
+      "weight_kg": -0.242,
+      "co2_wltp": 0.194,
+      "fuel_cons": 0.101,
+      "prev_owners": 0.561
+    },
+    "mileage": {
+      "log_price": -0.63,
+      "age": 0.829,
+      "mileage": 1.0,
+      "power_kw": -0.15,
+      "cylinders_volume_cc": 0.1,
+      "weight_kg": -0.119,
+      "co2_wltp": 0.15,
+      "fuel_cons": -0.033,
+      "prev_owners": 0.465
+    },
+    "power_kw": {
+      "log_price": 0.74,
+      "age": -0.071,
+      "mileage": -0.15,
+      "power_kw": 1.0,
+      "cylinders_volume_cc": 0.842,
+      "weight_kg": 0.55,
+      "co2_wltp": 0.25,
+      "fuel_cons": 0.558,
+      "prev_owners": 0.015
+    },
+    "cylinders_volume_cc": {
+      "log_price": 0.512,
+      "age": 0.182,
+      "mileage": 0.1,
+      "power_kw": 0.842,
+      "cylinders_volume_cc": 1.0,
+      "weight_kg": 0.5,
+      "co2_wltp": 0.428,
+      "fuel_cons": 0.488,
+      "prev_owners": 0.145
+    },
+    "weight_kg": {
+      "log_price": 0.474,
+      "age": -0.242,
+      "mileage": -0.119,
+      "power_kw": 0.55,
+      "cylinders_volume_cc": 0.5,
+      "weight_kg": 1.0,
+      "co2_wltp": -0.134,
+      "fuel_cons": 0.072,
+      "prev_owners": -0.128
+    },
+    "co2_wltp": {
+      "log_price": 0.163,
+      "age": 0.194,
+      "mileage": 0.15,
+      "power_kw": 0.25,
+      "cylinders_volume_cc": 0.428,
+      "weight_kg": -0.134,
+      "co2_wltp": 1.0,
+      "fuel_cons": 0.936,
+      "prev_owners": 0.106
+    },
+    "fuel_cons": {
+      "log_price": 0.432,
+      "age": 0.101,
+      "mileage": -0.033,
+      "power_kw": 0.558,
+      "cylinders_volume_cc": 0.488,
+      "weight_kg": 0.072,
+      "co2_wltp": 0.936,
+      "fuel_cons": 1.0,
+      "prev_owners": 0.07
+    },
+    "prev_owners": {
+      "log_price": -0.274,
+      "age": 0.561,
+      "mileage": 0.465,
+      "power_kw": 0.015,
+      "cylinders_volume_cc": 0.145,
+      "weight_kg": -0.128,
+      "co2_wltp": 0.106,
+      "fuel_cons": 0.07,
+      "prev_owners": 1.0
+    }
+  },
+  "strong_pairs": [
+    [
+      "age",
+      "mileage",
+      0.703
+    ],
+    [
+      "power_kw",
+      "cylinders_volume_cc",
+      0.838
+    ]
+  ],
+  "kruskal_log_price": {
+    "body_type": {
+      "H": 17733.5,
+      "p": 0.0,
+      "epsilon_sq": 0.156
+    },
+    "fuel": {
+      "H": 13153.4,
+      "p": 0.0,
+      "epsilon_sq": 0.115
+    },
+    "make": {
+      "H": 53235.0,
+      "p": 0.0,
+      "epsilon_sq": 0.467
+    },
+    "transmission": {
+      "H": 21322.6,
+      "p": 0.0,
+      "epsilon_sq": 0.188
+    },
+    "seller_type": {
+      "H": 6355.4,
+      "p": 0.0,
+      "epsilon_sq": 0.056
+    }
+  },
+  "cramers_v_pairs": {
+    "make x body_type": 0.164,
+    "make x fuel": 0.178,
+    "body_type x fuel": 0.169,
+    "make x country_code": 0.155,
+    "fuel x transmission": 0.18
+  },
+  "listings_by_reg_year": {
+    "2000": 471,
+    "2001": 599,
+    "2002": 718,
+    "2003": 686,
+    "2004": 804,
+    "2005": 961,
+    "2006": 1184,
+    "2007": 824,
+    "2008": 790,
+    "2009": 875,
+    "2010": 893,
+    "2011": 910,
+    "2012": 858,
+    "2013": 810,
+    "2014": 3878,
+    "2015": 4052,
+    "2016": 4581,
+    "2017": 4533,
+    "2018": 5938,
+    "2019": 6613,
+    "2020": 14961,
+    "2021": 7502,
+    "2022": 9080,
+    "2023": 3873,
+    "2024": 7267,
+    "2025": 29975,
+    "2026": 147
+  },
+  "condition_share_pct": {
+    "Used": 81.55,
+    "Unknown": 12.11,
+    "New": 3.36,
+    "Pre-registered": 2.99
+  },
+  "fuel_share_by_year_recent": {
+    "Gasoline": {
+      "2021": 42.62,
+      "2022": 39.91,
+      "2023": 51.09,
+      "2024": 43.04,
+      "2025": 32.22,
+      "2026": 20.41
+    },
+    "Diesel": {
+      "2021": 28.26,
+      "2022": 24.09,
+      "2023": 13.62,
+      "2024": 16.3,
+      "2025": 25.88,
+      "2026": 5.44
+    },
+    "Electric/Gasoline": {
+      "2021": 20.27,
+      "2022": 23.63,
+      "2023": 25.31,
+      "2024": 29.47,
+      "2025": 20.87,
+      "2026": 40.82
+    },
+    "Electric": {
+      "2021": 4.76,
+      "2022": 7.61,
+      "2023": 9.18,
+      "2024": 8.83,
+      "2025": 14.68,
+      "2026": 28.57
+    }
+  }
+}
